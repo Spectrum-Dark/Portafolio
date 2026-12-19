@@ -16,16 +16,16 @@ export function ContactSection({ profile }) {
   return (
     <section
       id="contacto"
-      className="mx-auto max-w-359 px-6 py-24 text-center md:px-11.5 md:py-36"
+      className="mx-auto max-w-359 px-5 py-16 text-center sm:px-6 sm:py-24 md:px-11.5 md:py-36"
     >
       <div className="mx-auto max-w-180.5">
-        <Reveal as="h2" className="text-[38px] leading-[1.04] font-[510] tracking-[-0.022em] text-heading sm:text-[52px] md:text-[72px] md:leading-none">
+        <Reveal as="h2" className="text-[32px] leading-[1.06] font-[510] tracking-[-0.03em] text-heading sm:text-[48px] md:text-[72px] md:leading-none md:tracking-[-0.022em]">
           Hablemos de tu próximo proyecto.
         </Reveal>
-        <p className="mt-5 text-[14px] text-muted sm:text-[15px]">
+        <p className="mx-auto mt-4 max-w-md text-[14px] leading-relaxed text-muted sm:mt-5 sm:text-[15px]">
           Encuéntrame en mis redes o escríbeme directamente.
         </p>
-        <Reveal as="ul" className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4" delay={0.08}>
+        <Reveal as="ul" className="mt-6 flex flex-wrap items-center justify-center gap-3 sm:mt-8 sm:gap-4" delay={0.08}>
           {links.map(({ label, href, icon, Icon }) => (
             <li key={label}>
               <a

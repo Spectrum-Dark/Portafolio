@@ -6,7 +6,7 @@ export function Hero({ profile }) {
   return (
     <section
       id="hero"
-      className="relative mx-auto max-w-359 overflow-hidden px-6 pt-32 pb-20 md:px-11.5 md:pt-40"
+      className="relative mx-auto max-w-359 overflow-hidden px-5 pt-28 pb-14 sm:px-6 sm:pt-32 sm:pb-16 md:px-11.5 md:pt-40 md:pb-20"
     >
       <div className="pointer-events-none absolute inset-x-0 top-20 z-0 hidden justify-end md:top-10 md:right-[-1.5rem] md:flex">
         <Reveal
@@ -27,8 +27,8 @@ export function Hero({ profile }) {
           </span>
         </Reveal>
 
-        <Reveal as="div" className="mt-8 flex max-w-2xl flex-col items-start gap-4 border-t border-white/8 pt-5" delay={0.12}>
-          <p className="max-w-2xl text-[15px] leading-[1.6] tracking-[-0.011em] text-muted">
+        <Reveal as="div" className="mt-6 flex max-w-2xl flex-col items-start gap-3 border-t border-white/8 pt-4 sm:mt-8 sm:gap-4 sm:pt-5" delay={0.12}>
+          <p className="max-w-2xl text-[14px] leading-relaxed tracking-[-0.011em] text-muted sm:text-[15px] sm:leading-[1.6]">
             {profile.summary}
           </p>
           <a href="#proyectos" onClick={scrollToSection} className="text-[13px] text-body transition hover:text-white">
@@ -37,13 +37,13 @@ export function Hero({ profile }) {
         </Reveal>
       </div>
 
-      <div className="linear-casing relative z-10 mt-14 overflow-hidden p-4 md:p-8">
+      <div className="linear-casing relative z-10 mt-9 overflow-hidden p-3 sm:mt-14 sm:p-4 md:p-8">
         <div className="linear-light-field pointer-events-none absolute -top-24 left-1/2 h-100 w-100 -translate-x-1/2 rounded-full" />
 
         <div className="relative grid gap-4 lg:grid-cols-12">
-          <div className="linear-panel p-5 lg:col-span-8">
+          <div className="linear-panel min-w-0 p-4 sm:p-5 lg:col-span-8">
             <div className="flex flex-col items-start gap-2 border-b border-white/8 pb-3 font-mono text-[11px] leading-relaxed text-muted uppercase sm:flex-row sm:items-center sm:justify-between sm:text-[12px]">
-              <span>FIG 0.1 - INVENTARIO &amp; FACTURACIÓN</span>
+              <span className="break-words">FIG 0.1 - INVENTARIO &amp; FACTURACIÓN</span>
               <span className="text-faint">REACT - LARAVEL 13 - MYSQL</span>
             </div>
             <div className="mt-4 grid gap-3 sm:grid-cols-3">
@@ -68,12 +68,12 @@ export function Hero({ profile }) {
             </div>
           </div>
 
-          <div className="linear-panel flex flex-col justify-between p-5 lg:col-span-4">
+          <div className="linear-panel min-w-0 flex flex-col justify-between p-4 sm:p-5 lg:col-span-4">
             <div>
               <p className="font-mono text-[12px] text-muted uppercase">
                 DISPONIBILIDAD
               </p>
-              <p className="mt-2 text-[15px] leading-[1.55] text-body">
+              <p className="mt-2 break-words text-[14px] leading-relaxed text-body sm:text-[15px] sm:leading-[1.55]">
                 {profile.role} - {profile.location}
               </p>
             </div>

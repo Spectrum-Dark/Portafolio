@@ -4,28 +4,28 @@ export function ProjectsSection({ projects }) {
   return (
     <section
       id="proyectos"
-      className="mx-auto max-w-359 px-6 py-24 md:px-11.5 md:py-32"
+      className="mx-auto max-w-359 px-5 py-16 sm:px-6 sm:py-20 md:px-11.5 md:py-32"
     >
-      <Reveal as="div" className="grid gap-6 border-b border-white/8 pb-10 md:grid-cols-2 md:px-8">
-        <h2 className="text-[36px] leading-none font-[510] tracking-[-0.022em] md:text-[48px]">
+      <Reveal as="div" className="grid gap-4 border-b border-white/8 pb-7 sm:gap-6 sm:pb-10 md:grid-cols-2 md:px-8">
+        <h2 className="text-[32px] leading-tight font-[510] tracking-[-0.022em] sm:text-[40px] md:text-[48px]">
           Proyectos
         </h2>
-        <p className="text-[18px] leading-[1.35] tracking-[-0.012em] text-muted md:text-[24px]">
+        <p className="text-[16px] leading-relaxed tracking-[-0.012em] text-muted sm:text-[18px] md:text-[24px] md:leading-[1.35]">
           Sistemas construidos con enfoque en integridad de datos, reglas de
           negocio y entrega operativa.
         </p>
       </Reveal>
 
-      <div className="mt-10 grid gap-4 md:grid-cols-2 md:px-8">
+      <div className="mt-7 grid gap-3 sm:mt-10 sm:gap-4 md:grid-cols-2 md:px-8">
         {projects.map((project, index) => (
           <Reveal
             as="article"
             key={project.id}
             delay={index * 0.035}
-            className="linear-panel flex flex-col justify-between p-6"
+            className="linear-panel flex flex-col justify-between p-5 sm:p-6"
           >
             <div>
-              <div className="flex items-center justify-between font-mono text-[12px] text-faint uppercase">
+              <div className="flex items-start justify-between gap-3 font-mono text-[10px] leading-relaxed text-faint uppercase sm:text-[12px]">
                 <span>{project.category}</span>
                 <span>{project.year}</span>
               </div>

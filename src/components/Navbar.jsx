@@ -59,7 +59,7 @@ export function Navbar({ cvUrl }) {
             <animated.ul
               id="portfolio-navigation"
               style={style}
-              className="linear-panel absolute inset-x-4 top-[calc(100%+0.5rem)] flex flex-col gap-1 p-2 shadow-2xl md:hidden"
+              className="linear-panel absolute inset-x-4 top-[calc(100%+0.5rem)] flex flex-col gap-1 p-2 shadow-2xl lg:hidden"
             >
               {navItems.map(({ href, label, Icon }) => (
                 <li key={href}>
@@ -77,7 +77,7 @@ export function Navbar({ cvUrl }) {
           ) : null,
         )}
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {navItems.map(({ href, label, Icon }) => (
             <li key={href}>
               <a
@@ -108,7 +108,7 @@ export function Navbar({ cvUrl }) {
             aria-expanded={menuOpen}
             aria-controls="portfolio-navigation"
             onClick={() => setMenuOpen((open) => !open)}
-            className="inline-flex size-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-heading transition hover:bg-white/10 md:hidden"
+          className="inline-flex size-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-heading transition hover:bg-white/10 lg:hidden"
           >
             {menuOpen ? <X size={19} /> : <Menu size={19} />}
           </button>

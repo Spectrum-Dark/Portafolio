@@ -2,15 +2,15 @@ export function EducationAndCertsSection({ education, certifications }) {
   return (
     <section
       id="formacion"
-      className="mx-auto max-w-359 px-6 py-16 md:px-11.5 md:py-24"
+      className="mx-auto max-w-359 px-5 py-14 sm:px-6 sm:py-16 md:px-11.5 md:py-24"
     >
-      <div className="border-t border-white/8 pt-10 sm:pt-12 md:px-8">
-        <Reveal as="h2" className="text-[34px] leading-tight font-[510] tracking-[-0.022em] text-heading sm:text-[42px] md:text-[48px]">
+      <div className="border-t border-white/8 pt-9 sm:pt-12 md:px-8">
+        <Reveal as="h2" className="text-[30px] leading-tight font-[510] tracking-[-0.022em] text-heading sm:text-[40px] md:text-[48px]">
           Formación y certificados
         </Reveal>
 
-        <Reveal as="article" className="linear-panel mt-8 p-5 sm:mt-10 sm:p-7" delay={0.08}>
-          <div className="grid gap-8 md:grid-cols-2 md:gap-0">
+        <Reveal as="article" className="linear-panel mt-6 p-4 sm:mt-10 sm:p-6 md:p-7" delay={0.08}>
+          <div className="grid gap-6 md:grid-cols-2 md:gap-0">
             <div className="min-w-0 md:pr-8">
               <h3 className="font-mono text-[12px] text-muted uppercase">
                 Formación académica
@@ -30,15 +30,15 @@ export function EducationAndCertsSection({ education, certifications }) {
               </ul>
             </div>
 
-            <div className="min-w-0 border-t border-white/8 pt-7 md:border-l md:border-t-0 md:pl-8 md:pt-0">
+            <div className="min-w-0 border-t border-white/8 pt-6 md:border-l md:border-t-0 md:pl-8 md:pt-0">
               <h3 className="font-mono text-[12px] text-muted uppercase">
                 Certificados
               </h3>
               {certifications.length > 0 ? (
                 <ul className="mt-4 divide-y divide-white/8">
                   {certifications.map((cert) => (
-                    <li key={cert.title} className="py-3.5 first:pt-0 last:pb-0">
-                      <p className="text-[15px] font-[510] leading-snug text-heading">
+                    <li key={cert.title} className="py-3 first:pt-0 last:pb-0 sm:py-3.5">
+                      <p className="break-words text-[14px] font-[510] leading-snug text-heading sm:text-[15px]">
                         {cert.title}
                       </p>
                       <p className="mt-1 text-[13px] leading-relaxed text-muted">
