@@ -21,10 +21,8 @@ export function Hero({ profile }) {
 
       <div className="relative z-10 md:px-8">
         <Reveal as="h1" className="max-w-4xl text-[32px] leading-[1.06] font-[510] tracking-[-0.03em] text-heading sm:text-[38px] md:max-w-[68%] md:text-[64px] md:leading-none md:tracking-[-0.022em]">
-          Sistemas web, APIs y bases de datos.
-          <span className="block text-muted">
-            Ingeniería práctica desde Nicaragua.
-          </span>
+          Desarrollo de software para empresas.
+          <span className="mt-2 block text-[22px] leading-tight font-normal tracking-[-0.015em] text-muted sm:text-[26px] md:mt-3 md:text-[32px] md:leading-[1.15]">Procesos más eficientes. Soluciones confiables.</span>
         </Reveal>
 
         <Reveal as="div" className="mt-6 flex max-w-2xl flex-col items-start gap-3 border-t border-white/8 pt-4 sm:mt-8 sm:gap-4 sm:pt-5" delay={0.12}>
@@ -71,7 +69,7 @@ export function Hero({ profile }) {
           <div className="linear-panel min-w-0 flex flex-col justify-between p-4 sm:p-5 lg:col-span-4">
             <div>
               <p className="font-mono text-[12px] text-muted uppercase">
-                DISPONIBILIDAD
+            PERFIL PROFESIONAL
               </p>
               <p className="mt-2 break-words text-[14px] leading-relaxed text-body sm:text-[15px] sm:leading-[1.55]">
                 {profile.role} - {profile.location}

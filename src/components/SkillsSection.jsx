@@ -5,6 +5,9 @@ const GROUPS = [
   { key: "databases", code: "FIG 04", label: "Bases de datos" },
   { key: "toolingAndApis", code: "FIG 05", label: "APIs & Control" },
   { key: "infrastructure", code: "FIG 06", label: "Redes & Soporte" },
+  { key: "automationAndAi", code: "FIG 07", label: "Automatización & IA" },
+  { key: "deployment", code: "FIG 08", label: "Despliegue & plataformas" },
+  { key: "languagesAndCommunication", code: "FIG 09", label: "Idiomas" },
 ];
 
 export function SkillsSection({ skills }) {
@@ -15,10 +18,10 @@ export function SkillsSection({ skills }) {
     >
       <div className="border-t border-white/8 pt-10 sm:pt-12 md:px-8">
         <Reveal as="h2" className="max-w-3xl text-[30px] leading-[1.08] font-(--font-weight-instrument) tracking-[-0.022em] sm:text-[38px] md:text-[48px]">
-          Stack técnico.
+          Competencias técnicas.
           <span className="text-muted">
             {" "}
-            Herramientas listas para producción y campo.
+            Conocimientos aplicados a desarrollo y operación.
           </span>
         </Reveal>
 

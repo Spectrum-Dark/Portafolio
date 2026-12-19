@@ -1,12 +1,12 @@
 export const portfolioData = {
   profile: {
     name: "Bryan Antonio Muñoz Quezada",
-    role: "Ingeniero en Tecnologías de la Información (en proceso de titulación) | Desarrollador Full-Stack & Analista Técnico-Funcional",
+    role: "Ingeniero en Tecnologías de la Información | Desarrollador de software",
     location: "Chichigalpa, Nicaragua",
     phone: "+505 5773 7230",
     email: "24phoenix99@gmail.com",
     summary:
-      "Desarrollador de aplicaciones web, móviles y de escritorio con base sólida en bases de datos, APIs RESTful, soporte técnico y redes informáticas. Orientado a construir soluciones mantenibles y documentar reglas de negocio.",
+      "Ingeniero en Tecnologías de la Información con experiencia en desarrollo de aplicaciones web, móviles y de escritorio, gestión de bases de datos, soporte técnico e infraestructura de redes. Cuenta con conocimientos en automatización de procesos e integración de herramientas de inteligencia artificial para mejorar flujos de trabajo.",
     links: {
       facebook: "https://www.facebook.com/profile.php?id=61581026972772",
       github: "https://github.com/Spectrum-Dark",
@@ -21,14 +21,15 @@ export const portfolioData = {
       title:
         "Sistema de Control de Inventario y Facturación de Repuestos de Vehículos",
       year: "2026",
+      subtitle: "Proyecto de titulación",
       category: "Web Full-Stack",
       stack: ["React", "Vite", "Laravel 13", "MySQL", "RESTful API"],
       problem:
-        "Controlar existencias, compatibilidad de piezas por vehículo y facturación multi-formato sin perder trazabilidad de movimientos.",
+        "Sistema web integral para gestionar existencias, compatibilidad de repuestos por vehículo y facturación en distintos formatos, con trazabilidad de movimientos.",
       highlights: [
         "Esquema MySQL normalizado en 3FN (18 tablas) con validación de compatibilidad pieza-vehículo.",
-        "Auditoría kardex automatizada, RBAC y respaldos/restauración SQL en tiempo real.",
-        "Exportación multi-formato: PDF carta, tickets térmicos (58 mm y 80 mm) y Excel.",
+        "Implementación de kardex y control de acceso basado en roles (RBAC), con funciones de respaldo y restauración de la base de datos.",
+        "Generación de documentos PDF, comprobantes térmicos de 58 mm y 80 mm, y archivos Excel.",
       ],
       repoUrl: "",
       demoUrl: "",
@@ -36,11 +37,11 @@ export const portfolioData = {
     {
       id: "control-horarios",
       title: "Sistema Automatizado de Control de Horarios de Clases",
-      year: "2025",
+      year: "2019–2020",
       category: "Escritorio",
       stack: ["C#", "Windows Forms", "SQL Server"],
       problem:
-        "Organizar y consultar asignaciones académicas evitando solapamientos de aulas y docentes.",
+        "Aplicación de escritorio para administrar horarios académicos y facilitar la consulta de asignaciones.",
       highlights: [
         "Aplicación de escritorio conectada a SQL Server para gestión de horarios y consultas.",
       ],
@@ -54,7 +55,7 @@ export const portfolioData = {
       category: "Trabajo Interdisciplinario",
       stack: ["Arquitectura Web", "APIs RESTful", "Trabajo en Equipo"],
       problem:
-        "Prototipar y defender una solución de software bajo restricción de tiempo en equipo multidisciplinario.",
+        "Colaboración en un equipo multidisciplinario para desarrollar y presentar una propuesta tecnológica durante una competencia de innovación.",
       highlights: [
         "Primer lugar en la categoría Innovación Tecnológica del II Rally Nacional Nicaragua Innova.",
         "Reconocimientos por participación en el rally y en su segunda edición nacional.",
@@ -85,18 +86,21 @@ export const portfolioData = {
     frameworks: ["React", "Vite", "Laravel 13"],
     databases: ["MySQL", "SQL Server", "SQLite", "Firebase", "Supabase"],
     toolingAndApis: ["Git", "GitHub", "APIs RESTful"],
+    deployment: ["DigitalOcean", "Vercel", "Cloudflare", "Despliegue de aplicaciones web"],
+    languagesAndCommunication: ["Español", "Inglés técnico"],
     infrastructure: [
       "Cableado estructurado UTP (RJ45)",
       "Configuración básica de routers",
       "Mantenimiento de equipos informáticos",
     ],
+    automationAndAi: ["Automatización de procesos", "Integración de herramientas de IA", "Productividad técnica"],
   },
 
   education: [
     {
       institution: "Universidad Nacional Autónoma de Nicaragua (UNAN-León)",
       degree: "Ingeniería en Tecnologías de la Información",
-      status: "En proceso de titulación",
+      status: "Ingeniero titulado",
       period: "",
     },
     {
@@ -105,6 +109,12 @@ export const portfolioData = {
       degree: "Técnico Especialista en Programación",
       status: "Titulado",
       period: "2020",
+    },
+    {
+      institution: "INATEC - INTAE Rolando Rodríguez González (Chichigalpa)",
+      degree: "Operador de Microcomputadora",
+      status: "Formación técnica",
+      period: "2014",
     },
     {
       institution: "Educación Secundaria",

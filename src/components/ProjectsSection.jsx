@@ -11,8 +11,7 @@ export function ProjectsSection({ projects }) {
           Proyectos
         </h2>
         <p className="text-[16px] leading-relaxed tracking-[-0.012em] text-muted sm:text-[18px] md:text-[24px] md:leading-[1.35]">
-          Sistemas construidos con enfoque en integridad de datos, reglas de
-          negocio y entrega operativa.
+          Soluciones orientadas a mejorar procesos, organizar información y apoyar la operación.
         </p>
       </Reveal>
 
@@ -32,6 +31,7 @@ export function ProjectsSection({ projects }) {
               <h3 className="mt-3 text-[20px] leading-tight font-[510] tracking-[-0.015em] text-heading">
                 {project.title}
               </h3>
+              {project.subtitle && <p className="mt-1 text-[13px] text-body">{project.subtitle}</p>}
               <p className="mt-3 text-[15px] leading-[1.6] text-muted">
                 {project.problem}
               </p>
