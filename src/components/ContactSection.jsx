@@ -1,5 +1,5 @@
 import { Mail } from "lucide-react";
-import { siGithub, siTiktok, siWhatsapp } from "simple-icons";
+import { siFacebook, siGithub, siTiktok } from "simple-icons";
 import { Reveal } from "./Reveal";
 
 const iconLinkClass =
@@ -7,10 +7,10 @@ const iconLinkClass =
 
 export function ContactSection({ profile }) {
   const links = [
-    { label: "GitHub", href: profile.links.github, icon: siGithub },
+    { label: "Facebook", href: profile.links.facebook, icon: siFacebook },
     { label: "TikTok", href: profile.links.tiktok, icon: siTiktok },
     { label: "Correo electrónico", href: `mailto:${profile.email}`, Icon: Mail },
-    { label: "WhatsApp", href: profile.links.whatsapp, icon: siWhatsapp },
+    { label: "GitHub", href: profile.links.github, icon: siGithub },
   ];
 
   return (
@@ -32,8 +32,8 @@ export function ContactSection({ profile }) {
                 href={href}
                 aria-label={label}
                 title={label}
-                target={label === "GitHub" || label === "TikTok" || label === "WhatsApp" ? "_blank" : undefined}
-                rel={label === "GitHub" || label === "TikTok" || label === "WhatsApp" ? "noreferrer" : undefined}
+                target={label !== "Correo electrónico" ? "_blank" : undefined}
+                rel={label !== "Correo electrónico" ? "noreferrer" : undefined}
                 className={iconLinkClass}
               >
                 {Icon ? (

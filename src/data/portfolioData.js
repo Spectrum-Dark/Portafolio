@@ -8,9 +8,9 @@ export const portfolioData = {
     summary:
       "Desarrollador de aplicaciones web, móviles y de escritorio con base sólida en bases de datos, APIs RESTful, soporte técnico y redes informáticas. Orientado a construir soluciones mantenibles y documentar reglas de negocio.",
     links: {
+      facebook: "https://www.facebook.com/profile.php?id=61581026972772",
       github: "https://github.com/Spectrum-Dark",
       tiktok: "https://www.tiktok.com/@24bryan99?lang=es",
-      whatsapp: "https://wa.me/50557737230",
       cvUrl: "/Curriculum%20Vitae.pdf",
     },
   },
