@@ -1,0 +1,49 @@
+const GROUPS = [
+  { key: "languages", code: "FIG 01", label: "Lenguajes" },
+  { key: "frameworks", code: "FIG 02", label: "Web & Frameworks" },
+  { key: "mobile", code: "FIG 03", label: "Móvil" },
+  { key: "databases", code: "FIG 04", label: "Bases de datos" },
+  { key: "toolingAndApis", code: "FIG 05", label: "APIs & Control" },
+  { key: "infrastructure", code: "FIG 06", label: "Redes & Soporte" },
+];
+
+export function SkillsSection({ skills }) {
+  return (
+    <section
+      id="competencias"
+      className="mx-auto max-w-359 px-6 py-20 md:px-11.5 md:py-28"
+    >
+      <div className="border-t border-white/8 pt-12 md:px-8">
+        <Reveal as="h2" className="max-w-3xl text-[32px] leading-[1.08] font-(--font-weight-instrument) tracking-[-0.022em] md:text-[48px]">
+          Stack técnico.
+          <span className="text-muted">
+            {" "}
+            Herramientas listas para producción y campo.
+          </span>
+        </Reveal>
+
+        <div className="mt-12 grid gap-px overflow-hidden rounded-xl border border-white/8 bg-white/8 sm:grid-cols-2 lg:grid-cols-3">
+          {GROUPS.map(({ key, code, label }, index) => (
+            <Reveal as="div" key={key} delay={index * 0.02} className="bg-canvas p-6">
+              <p className="font-mono text-[12px] text-faint uppercase">
+                {code} - {label}
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {(skills[key] || []).map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-full border border-white/8 bg-panel px-3 py-1 text-[13px] text-body"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+import { Reveal } from "./Reveal";
+

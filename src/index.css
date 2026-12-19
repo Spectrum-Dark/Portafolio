@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #08090a;
+  --color-deep-frame: #090a0b;
+  --color-panel: #0f1011;
+  --color-frame: #101112;
+  --color-soft-wash: #141516;
+  --color-edge: #1c1d1e;
+  --color-rule: #23252a;
+  --color-panel-edge: #262727;
+  --color-faint: #777d87;
+  --color-muted: #a0a5ae;
+  --color-body: #d0d6e0;
+  --color-button: #e5e5e6;
+  --color-heading: #f7f8f8;
+  --color-proof-lime: #e4f222;
+  --color-proof-blue: #d1e6ff;
+  --color-proof-lilac: #ece3ff;
+  --font-sans: "Inter Variable", "SF Pro Display", -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Berkeley Mono", "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  background: var(--color-canvas);
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+html { scroll-behavior: smooth; }
+
+section[id] { scroll-margin-top: 6.5rem; }
+
+body { min-width: 320px; min-height: 100vh; margin: 0; background: var(--color-canvas); }
+::selection { color: var(--color-canvas); background: var(--color-proof-blue); }
+a { text-decoration: none; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--color-proof-blue); outline-offset: 3px; }
+
+@layer components {
+  .linear-panel {
+    border: 1px solid rgb(255 255 255 / 8%);
+    border-radius: 12px;
+    background: var(--color-panel);
+    box-shadow: 0 2px 32px rgb(0 0 0 / 25%);
+    transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+  }
+  .linear-panel:hover { border-color: rgb(255 255 255 / 14%); }
+  .linear-casing { border: 1px solid rgb(255 255 255 / 8%); border-radius: 16px; background: var(--color-frame); }
+  .linear-light-field { background: radial-gradient(circle, rgb(255 255 255 / 5%), transparent 68%); }
+  .hero-portrait {
+    opacity: .82;
+    mix-blend-mode: screen;
+    mask-image: linear-gradient(to bottom, #000 54%, rgb(0 0 0 / 82%) 70%, transparent 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
