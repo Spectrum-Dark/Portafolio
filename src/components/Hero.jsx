@@ -72,7 +72,7 @@ export function Hero({ profile }) {
             PERFIL PROFESIONAL
               </p>
               <p className="mt-2 break-words text-[14px] leading-relaxed text-body sm:text-[15px] sm:leading-[1.55]">
-                {profile.role} - {profile.location}
+                {profile.role} · {profile.location}
               </p>
             </div>
           </div>

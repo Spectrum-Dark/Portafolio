@@ -52,6 +52,11 @@ export function ProjectsSection({ projects }) {
                 </li>
               ))}
             </ul>
+            {project.demoUrl && (
+              <a href={project.demoUrl} target="_blank" rel="noreferrer" className="mt-5 inline-flex min-h-10 w-fit items-center gap-2 rounded-full bg-button px-4 text-[13px] font-medium text-canvas transition hover:bg-white">
+                Ver proyecto <span aria-hidden="true">↗</span>
+              </a>
+            )}
           </Reveal>
         ))}
       </div>

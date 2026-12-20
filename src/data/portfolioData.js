@@ -1,12 +1,12 @@
 export const portfolioData = {
   profile: {
     name: "Bryan Antonio Muñoz Quezada",
-    role: "Ingeniero en Tecnologías de la Información | Desarrollador de software",
+    role: "Ingeniero en Tecnologías de la Información con énfasis en Desarrollo Web y Marketing Digital",
     location: "Chichigalpa, Nicaragua",
     phone: "+505 5773 7230",
     email: "24phoenix99@gmail.com",
     summary:
-      "Ingeniero en Tecnologías de la Información con experiencia en desarrollo de aplicaciones web, móviles y de escritorio, gestión de bases de datos, soporte técnico e infraestructura de redes. Cuenta con conocimientos en automatización de procesos e integración de herramientas de inteligencia artificial para mejorar flujos de trabajo.",
+      "Experiencia en desarrollo de aplicaciones web, móviles y de escritorio, gestión de bases de datos, soporte técnico e infraestructura de redes. Conocimientos en automatización de procesos e integración de herramientas de inteligencia artificial para mejorar flujos de trabajo.",
     links: {
       facebook: "https://www.facebook.com/profile.php?id=61581026972772",
       github: "https://github.com/Spectrum-Dark",
@@ -30,7 +30,7 @@ export const portfolioData = {
         "Interfaz adaptable con capacidades PWA y distribución para Android.",
       ],
       repoUrl: "",
-      demoUrl: "",
+      demoUrl: "https://phoenix-manager-dun.vercel.app/",
     },
     {
       id: "inventario-repuestos",
@@ -102,14 +102,23 @@ export const portfolioData = {
     frameworks: ["React", "Vite", "Laravel 13"],
     databases: ["MySQL", "SQL Server", "SQLite", "Firebase", "Supabase"],
     toolingAndApis: ["Git", "GitHub", "APIs RESTful"],
-    deployment: ["DigitalOcean", "Vercel", "Cloudflare", "Despliegue de aplicaciones web"],
+    deployment: [
+      "DigitalOcean",
+      "Vercel",
+      "Cloudflare",
+      "Despliegue de aplicaciones web",
+    ],
     languagesAndCommunication: ["Español", "Inglés técnico"],
     infrastructure: [
       "Cableado estructurado UTP (RJ45)",
       "Configuración básica de routers",
       "Mantenimiento de equipos informáticos",
     ],
-    automationAndAi: ["Automatización de procesos", "Integración de herramientas de IA", "Productividad técnica"],
+    automationAndAi: [
+      "Automatización de procesos",
+      "Integración de herramientas de IA",
+      "Productividad técnica",
+    ],
   },
 
   education: [
@@ -142,27 +151,32 @@ export const portfolioData = {
 
   certifications: [
     {
-      title: "Primer lugar en Innovación Tecnológica, II Rally Nacional Nicaragua Innova",
+      title:
+        "Primer lugar en Innovación Tecnológica, II Rally Nacional Nicaragua Innova",
       issuer: "UNAN-León",
       date: "24 de agosto de 2024",
     },
     {
-      title: "Participación en el II Rally Nacional de Innovación Nicaragua Innova",
+      title:
+        "Participación en el II Rally Nacional de Innovación Nicaragua Innova",
       issuer: "UNAN-León",
       date: "24 de agosto de 2024",
     },
     {
-      title: "Reconocimiento por participación destacada en Nicaragua Innova 2024",
+      title:
+        "Reconocimiento por participación destacada en Nicaragua Innova 2024",
       issuer: "Comisión Nacional de Economía Creativa",
       date: "25 de agosto de 2024",
     },
     {
-      title: "Reconocimiento en la II Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
+      title:
+        "Reconocimiento en la II Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
       issuer: "INATEC",
       date: "11 de noviembre de 2020",
     },
     {
-      title: "Reconocimiento en la I Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
+      title:
+        "Reconocimiento en la I Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
       issuer: "INATEC",
       date: "30 de noviembre de 2019",
     },
