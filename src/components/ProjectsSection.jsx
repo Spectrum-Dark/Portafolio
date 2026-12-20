@@ -37,7 +37,7 @@ export function ProjectsSection({ projects }) {
               </p>
               <ul className="mt-4 space-y-1.5 border-t border-white/8 pt-4 text-[14px] text-body">
                 {project.highlights.map((item) => (
-                  <li key={item}>- {item}</li>
+                  <li key={item}>{item}</li>
                 ))}
               </ul>
             </div>

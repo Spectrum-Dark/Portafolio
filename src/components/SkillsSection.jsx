@@ -29,7 +29,7 @@ export function SkillsSection({ skills }) {
           {GROUPS.map(({ key, code, label }, index) => (
             <Reveal as="div" key={key} delay={index * 0.02} className="bg-canvas p-5 sm:p-6">
               <p className="font-mono text-[10px] text-faint uppercase sm:text-[12px]">
-                {code} - {label}
+                {code} · {label}
               </p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {(skills[key] || []).map((item) => (

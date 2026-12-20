@@ -22,7 +22,7 @@ export function EducationAndCertsSection({ education, certifications }) {
                       {item.degree}
                     </p>
                     <p className="mt-1 text-[13px] leading-relaxed text-muted">
-                      {item.institution} - {item.status}
+                      {item.institution}. {item.status}
                       {item.period && ` (${item.period})`}
                     </p>
                   </li>
@@ -42,7 +42,7 @@ export function EducationAndCertsSection({ education, certifications }) {
                         {cert.title}
                       </p>
                       <p className="mt-1 text-[13px] leading-relaxed text-muted">
-                        {cert.issuer}{cert.date && ` - ${cert.date}`}
+                        {cert.issuer}{cert.date && `, ${cert.date}`}
                       </p>
                     </li>
                   ))}

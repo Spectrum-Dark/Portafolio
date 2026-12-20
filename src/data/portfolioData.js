@@ -17,6 +17,22 @@ export const portfolioData = {
 
   projects: [
     {
+      id: "phoenix-manager",
+      title: "Phoenix Manager",
+      year: "2026",
+      category: "Aplicación web y móvil",
+      stack: ["React", "Vite", "Firebase Realtime Database", "PWA", "Android"],
+      problem:
+        "Aplicación para administrar clientes y solicitudes de recarga de juegos, con seguimiento de estados y consulta de movimientos.",
+      highlights: [
+        "Flujos diferenciados para clientes y administración, con registro e inicio de sesión.",
+        "Gestión de perfiles, solicitudes y movimientos mediante Firebase Realtime Database.",
+        "Interfaz adaptable con capacidades PWA y distribución para Android.",
+      ],
+      repoUrl: "",
+      demoUrl: "",
+    },
+    {
       id: "inventario-repuestos",
       title:
         "Sistema de Control de Inventario y Facturación de Repuestos de Vehículos",
@@ -50,7 +66,7 @@ export const portfolioData = {
     },
     {
       id: "rally-unan-leon",
-      title: "Participación en el Rally de Innovación - UNAN-León",
+      title: "Participación en el Rally de Innovación de UNAN León",
       year: "2024",
       category: "Trabajo Interdisciplinario",
       stack: ["Arquitectura Web", "APIs RESTful", "Trabajo en Equipo"],
@@ -105,13 +121,13 @@ export const portfolioData = {
     },
     {
       institution:
-        "INATEC - Centro Técnico Rolando Rodríguez González (Chichigalpa)",
+        "INATEC, Centro Técnico Rolando Rodríguez González (Chichigalpa)",
       degree: "Técnico Especialista en Programación",
       status: "Titulado",
       period: "2020",
     },
     {
-      institution: "INATEC - INTAE Rolando Rodríguez González (Chichigalpa)",
+      institution: "INATEC, INTAE Rolando Rodríguez González (Chichigalpa)",
       degree: "Operador de Microcomputadora",
       status: "Formación técnica",
       period: "2014",
@@ -126,32 +142,32 @@ export const portfolioData = {
 
   certifications: [
     {
-      title: "Primer lugar - Innovación Tecnológica, II Rally Nacional Nicaragua Innova",
+      title: "Primer lugar en Innovación Tecnológica, II Rally Nacional Nicaragua Innova",
       issuer: "UNAN-León",
       date: "24 de agosto de 2024",
     },
     {
-      title: "Participación - II Rally Nacional de Innovación Nicaragua Innova",
+      title: "Participación en el II Rally Nacional de Innovación Nicaragua Innova",
       issuer: "UNAN-León",
       date: "24 de agosto de 2024",
     },
     {
-      title: "Reconocimiento por participación destacada - Nicaragua Innova 2024",
+      title: "Reconocimiento por participación destacada en Nicaragua Innova 2024",
       issuer: "Comisión Nacional de Economía Creativa",
       date: "25 de agosto de 2024",
     },
     {
-      title: "Reconocimiento - II Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
+      title: "Reconocimiento en la II Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
       issuer: "INATEC",
       date: "11 de noviembre de 2020",
     },
     {
-      title: "Reconocimiento - I Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
+      title: "Reconocimiento en la I Jornada Nacional de Innovación y Tecnología (INNOVATEC)",
       issuer: "INATEC",
       date: "30 de noviembre de 2019",
     },
     {
-      title: "Curso de Operador de Microcomputadora - 180 horas",
+      title: "Curso de Operador de Microcomputadora, 180 horas",
       issuer: "INATEC, Centro Técnico Rolando Rodríguez González",
       date: "19 de agosto de 2014",
     },
